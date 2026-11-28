@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/StatDef[defName="AimingDelayFactor"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="AimingDelayFactor"]/parts</xpath>
+      <value>
+        <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_Warmup" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="AimingDelayFactor"]</xpath>
+      <value>
+        <parts>
+          <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_Warmup" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/StatDef[defName="RangedCooldownFactor"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="RangedCooldownFactor"]/parts</xpath>
+      <value>
+        <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_Cooldown" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="RangedCooldownFactor"]</xpath>
+      <value>
+        <parts>
+          <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_Cooldown" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/StatDef[defName="RangedWeapon_DamageMultiplier"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="RangedWeapon_DamageMultiplier"]/parts</xpath>
+      <value>
+        <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_WeaponDamage" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="RangedWeapon_DamageMultiplier"]</xpath>
+      <value>
+        <parts>
+          <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_WeaponDamage" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/StatDef[defName="RangedWeapon_ArmorPenetrationMultiplier"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="RangedWeapon_ArmorPenetrationMultiplier"]/parts</xpath>
+      <value>
+        <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_WeaponArmorPen" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="RangedWeapon_ArmorPenetrationMultiplier"]</xpath>
+      <value>
+        <parts>
+          <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_WeaponArmorPen" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/StatDef[defName="RangedWeapon_RangeMultiplier"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="RangedWeapon_RangeMultiplier"]/parts</xpath>
+      <value>
+        <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_WeaponRange" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/StatDef[defName="RangedWeapon_RangeMultiplier"]</xpath>
+      <value>
+        <parts>
+          <li Class="CarefulWithThatRock.Runtime.StatPart_CWTR_WeaponRange" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Careful With That Rock</name>
+  <author>null</author>
+  <packageId>null.carefulwiththatrock</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Unifies physical/handling ranged weapon scaling, firing modes, low-durability Auto-Store protection for Unique/Persona/Relic weapons, native projectile velocity tiers (with Option A split muscle-speed scaling &amp; automatic external speed-mod detection), and 7-gate projectile dodging into a RimWorld 1.7-optimized, compatibility-arbitrated framework.
+
+License, Art &amp; AI Disclosures:
+Licensed under the MIT License (see LICENSE and CREDITS.md). Bundles zero third-party code, XML, or media assets (uses vanilla RimWorld UI icons and sounds only). AI-assisted tools were used during development and testing under author review.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>RedMattis.BetterPrerequisites</li>
+    <li>RedMattis.BigSmall.Core</li>
+    <li>EBSG.Framework</li>
+    <li>cruesoe.vanillacombatoverhaul</li>
+    <li>drati.HoldBack</li>
+    <li>Fuu.NudistsEvasion</li>
+    <li>DanZinagri.ConfigurableDynamicCooldown</li>
+    <li>Donald.VCR</li>
+    <li>projectile.evasion</li>
+    <li>misstall.combattweaks</li>
+    <li>zal.friendlyfiretweaks</li>
+    <li>zal.yeetblades</li>
+    <li>automatic.gunplay</li>
+    <li>CETeam.CombatExtended</li>
+    <li>soap.overclock</li>
+    <li>SmashPhil.VehicleFramework</li>
+    <li>sarg.alphaarmoury</li>
+    <li>ferny.progressionarsenal</li>
+    <li>Maux36.Rimbody</li>
+    <li>OskarPotocki.VFE.Medieval2</li>
+    <li>OskarPotocki.VFE.Pirates</li>
+    <li>DankPyon.Medieval.Overhaul</li>
+    <li>Trickity.Samurai.Faction</li>
+    <li>tsoa.arsenal</li>
+    <li>Mlie.Rebound</li>
+    <li>Mlie.SupremeMelee</li>
+    <li>speculum.enhancedmotionvision.meleedeflect.en</li>
+    <li>Tiuchnir.DAC</li>
+    <li>sorakame.animecombat</li>
+  </loadAfter>
+</ModMetaData>

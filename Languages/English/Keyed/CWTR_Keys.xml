@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CWTR_ModTitle>Careful With That Rock</CWTR_ModTitle>
+  <CWTR_SuiteTitle>Careful With That Suite (Rock &amp; Stick)</CWTR_SuiteTitle>
+  <CWTR_ApplyRebuild>Apply &amp; Rebuild Cache</CWTR_ApplyRebuild>
+  <CWTR_ResetTab>Reset Tab</CWTR_ResetTab>
+  <CWTR_ModeNonLethal>Non-Lethal</CWTR_ModeNonLethal>
+  <CWTR_ModeNormal>Normal</CWTR_ModeNormal>
+  <CWTR_ModeMaxEffort>Maximum Effort</CWTR_ModeMaxEffort>
+  <CWTR_FiringModeGizmo>Mode: {0}</CWTR_FiringModeGizmo>
+  <CWTR_FiringModeGizmoDesc>Cycle firing effort for physical ranged weapons (Non-Lethal / Normal / Maximum Effort).</CWTR_FiringModeGizmoDesc>
+  <CWTR_PinProtectGizmo>Protect Weapon</CWTR_PinProtectGizmo>
+  <CWTR_PinProtectGizmoDesc>Pin this weapon for low-durability Auto-Store / 1-HP protection so raw wear cannot shatter it.</CWTR_PinProtectGizmoDesc>
+  <CWTR_UnlockLowHpGizmo>Unlock Low-HP Lock</CWTR_UnlockLowHpGizmo>
+  <CWTR_UnlockLowHpGizmoDesc>Clear the low-durability re-equip lock on this weapon so pawns may equip it again.</CWTR_UnlockLowHpGizmoDesc>
+  <CWTR_WeaponStowedMsg>{0} stowed {1} ({2}% HP) to prevent it from breaking.</CWTR_WeaponStowedMsg>
+  <CWTR_WeaponSnappedMsg>{0}'s {1} snapped from physical strain!</CWTR_WeaponSnappedMsg>
+  <CWTR_LowDurabilityBlockedReason>Weapon durability too low to fire safely</CWTR_LowDurabilityBlockedReason>
+  <CWTR_LowDurabilityCanEquipReason>Stowed at low durability (repair above {0}% or unlock manually)</CWTR_LowDurabilityCanEquipReason>
+  <CWTR_DodgedMote>Dodged</CWTR_DodgedMote>
+  <CWTR_DivedMote>Dived!</CWTR_DivedMote>
+</LanguageData>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>CWTR_MuscleStrain</defName>
+    <label>muscle strain</label>
+    <description>Temporary musculoskeletal fatigue caused by repeatedly drawing or throwing heavy ranged weapons at maximum effort. Recovers quickly with rest and causes no illness thoughts.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.85, 0.72, 0.45)</defaultLabelColor>
+    <isBad>false</isBad>
+    <makesSickThought>false</makesSickThought>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>0.05</initialSeverity>
+    <minSeverity>0.001</minSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="CarefulWithThatRock.Runtime.HediffCompProperties_CWTR_StrainRecovery">
+        <baseSeverityPerDay>-4.0</baseSeverityPerDay>
+        <restBonusMultiplier>1.5</restBonusMultiplier>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <minSeverity>0.01</minSeverity>
+        <label>warmed up</label>
+        <becomeVisible>false</becomeVisible>
+      </li>
+      <li>
+        <minSeverity>0.35</minSeverity>
+        <label>strained</label>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>-0.05</offset>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <minSeverity>0.70</minSeverity>
+        <label>overexerted</label>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>-0.12</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef ParentName="InjuryBase">
+    <defName>CWTR_PulledMuscle</defName>
+    <label>pulled muscle</label>
+    <labelNoun>a pulled muscle</labelNoun>
+    <description>Localized muscular strain and micro-tearing in a biological limb caused by overexertion or absorbing heavy weapon recoil. Non-bleeding, heals naturally with rest and faster with high healing speed.</description>
+    <defaultLabelColor>(0.90, 0.65, 0.35)</defaultLabelColor>
+    <lethalSeverity>-1</lethalSeverity>
+    <displayWound>false</displayWound>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <labelTendedWell>wrapped</labelTendedWell>
+        <labelTendedWellInner>treated</labelTendedWellInner>
+        <labelSolidTendedWell>braced</labelSolidTendedWell>
+      </li>
+    </comps>
+    <injuryProps>
+      <painPerSeverity>0.015</painPerSeverity>
+      <averagePainPerSeverityPermanent>0</averagePainPerSeverityPermanent>
+      <bleedRate>0</bleedRate>
+      <canMerge>true</canMerge>
+      <destroyedLabel>Torn muscle</destroyedLabel>
+      <destroyedOutLabel>Torn muscle</destroyedOutLabel>
+    </injuryProps>
+  </HediffDef>
+
+  <DamageDef>
+    <defName>CWTR_MuscleStrainDamage</defName>
+    <label>muscle strain</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>false</externalViolence>
+    <isRanged>false</isRanged>
+    <isExplosive>false</isExplosive>
+    <harmsHealth>true</harmsHealth>
+    <makesBlood>false</makesBlood>
+    <defaultDamage>2</defaultDamage>
+    <defaultStoppingPower>0</defaultStoppingPower>
+    <armorCategory IsNull="true"/>
+    <hediff>CWTR_PulledMuscle</hediff>
+    <deathMessage>{0} has died from severe overexertion.</deathMessage>
+  </DamageDef>
+
+  <CarefulWithThatRock.Core.CWTR_ExternalSpeedCompatDef>
+    <defName>CWTR_DefaultExternalSpeedCompat</defName>
+    <label>CWTR Default External Projectile Speed Registry</label>
+    <externalSpeedPackageIds>
+      <li>automatic.gunplay</li>
+      <li>fasterprojectiles</li>
+      <li>faster.projectiles</li>
+      <li>projectile.speed</li>
+      <li>com.yayo.combat3</li>
+      <li>Mlie.YayosCombat3</li>
+      <li>com.yayo.yayoCom</li>
+      <li>CETeam.CombatExtended</li>
+    </externalSpeedPackageIds>
+    <nonSpeedHarmonyOwnerAllowlist>
+      <li>null.carefulwiththatrock</li>
+      <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+      <li>OskarPotocki.VEF</li>
+      <li>OskarPotocki.VFECore</li>
+      <li>cruesoe.vanillacombatoverhaul</li>
+      <li>wowgag.guiperformancepatch</li>
+      <li>soap.overclock</li>
+    </nonSpeedHarmonyOwnerAllowlist>
+  </CarefulWithThatRock.Core.CWTR_ExternalSpeedCompatDef>
+</Defs>
